@@ -1,0 +1,14 @@
+{
+  "name": "rreead",
+  "owner": {"name": "Cuberson"},
+  "metadata": {
+    "description": "Claude Code plugins for selective context and efficient retrieval."
+  },
+  "plugins": [
+    {
+      "name": "selective-context",
+      "source": "./selective-context",
+      "description": "A local, searchable conversation archive with safe output trimming and durable memory."
+    }
+  ]
+}

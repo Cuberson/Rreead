@@ -1,0 +1,14 @@
+{
+  "name": "selective-context",
+  "version": "0.1.0",
+  "description": "Keep Claude Code's live context lean with a local, searchable conversation archive, safe output trimming, durable memory, and focused subagents.",
+  "author": {
+    "name": "Cuberson"
+  },
+  "homepage": "https://github.com/Cuberson/Rreead",
+  "repository": "https://github.com/Cuberson/Rreead",
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "keywords": ["context", "memory", "retrieval", "compaction", "mcp"],
+  "network": {"hosts": []}
+}

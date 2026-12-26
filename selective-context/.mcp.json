@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "context-lens": {
+      "command": "python3",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/mcp-server/server.py"],
+      "env": {
+        "STORE": "${CLAUDE_PLUGIN_DATA}/store.db",
+        "SELECTIVE_CONTEXT_PROJECT_DIR": "${CLAUDE_PROJECT_DIR}"
+      }
+    }
+  }
+}
