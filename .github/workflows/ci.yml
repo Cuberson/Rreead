@@ -1,0 +1,23 @@
+name: selective-context
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test
+        run: python3 -m unittest discover -s selective-context/tests -v
+      - name: Validate plugin
+        run: npm exec --yes --package=@anthropic-ai/claude-code@2.1.358 -- claude plugin validate ./selective-context --strict --profile directory
+      - name: Validate marketplace
+        run: npm exec --yes --package=@anthropic-ai/claude-code@2.1.358 -- claude plugin validate . --strict

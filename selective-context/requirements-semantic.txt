@@ -1,0 +1,3 @@
+# Optional. The core plugin and FTS5 require no pip dependencies.
+# Install only if you want offline semantic recall; pre-download a model separately.
+sentence-transformers>=3.0,<6
